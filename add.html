@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Course | Organizer</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+<header>
+    <h1>Add New Course</h1>
+</header>
+
+<nav>
+    <ul>
+        <li><a href="index.html"><i class="fa-solid fa-house"></i> Home</a></li>
+        <li><a href="courses.html"><i class="fa-solid fa-book"></i> My Courses</a></li>
+        <li><a href="add.html" class="active"><i class="fa-solid fa-plus"></i> Add Course</a></li>
+        <li><a href="contact.html"><i class="fa-solid fa-envelope"></i> Contact</a></li>
+    </ul>
+</nav>
+
+<main>
+    <section class="form-container">
+        <h2><i class="fa-solid fa-pen-to-square"></i> Course Information</h2>
+        <form action="#">
+            <div class="form-group">
+                <label for="courseName">Course Name</label>
+                <input type="text" id="courseName" placeholder="e.g. Computer Networks" required>
+            </div>
+
+            <div class="form-group">
+                <label for="instructor">Instructor</label>
+                <input type="text" id="instructor" placeholder="Dr. Name" required>
+            </div>
+
+            <div class="form-group">
+                <label for="credits">Credit Hours</label>
+                <input type="number" id="credits" min="1" max="5" placeholder="1-5" required>
+            </div>
+
+            <div class="form-group">
+                <label for="notes">Notes</label>
+                <textarea id="notes" rows="4" placeholder="Any extra details..."></textarea>
+            </div>
+
+            <button type="submit" class="btn-submit">
+                <i class="fa-solid fa-floppy-disk"></i> Add Course
+            </button>
+        </form>
+        <p class="form-footer-text">You can add your courses here to keep everything organized.</p>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2026 | Developed by <strong>Eyad Nagy</strong></p>
+</footer>
+
+</body>
+</html>
